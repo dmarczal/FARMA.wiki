@@ -1,6 +1,6 @@
 ### Welcome to FARMA!
 
-### Farma
+### FARMA
 Authoring Tool for Remediation of Errors with Mobility in Learning.
 
 ### How do install FARMA
