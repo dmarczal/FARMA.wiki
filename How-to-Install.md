@@ -13,6 +13,13 @@ postgresql
 postgresql-contrib
 ```
 
+Second, you need to install the Python and Sympy Lib
+
+```
+sudo apt-get install python3-pip
+pip3 install sympy
+```
+
 ### Instalation
 
 Clone the project repository using the command
